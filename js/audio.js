@@ -446,7 +446,11 @@ AudioJS.player.extend({
       </div>
     </div>
     <div class="ajs-time-control">
-      <span class="ajs-current-time-display">00:00</span><span> / </span><span class="ajs-duration-display">00:00</span>
+      <span class="ajs-current-time-display">
+        00:00
+      </span><span> / </span><span class="ajs-duration-display">
+        00:00
+      </span>
     </div>
     <div class="ajs-volume-control">
       <div>
@@ -472,6 +476,14 @@ AudioJS.player.extend({
     // Build the progress control
     this.progressControl = _A_.createElement("div", { className: "ajs-progress-control" });
     this.controls.appendChild(this.progressControl);
+    
+      // Build the progress control
+      this.prevTrack = _A_.createElement("div", { className: "ajs-prev-track", innerHTML: "<" });
+      this.controls.appendChild(this.prevTrack);
+      
+      // Build the progress control
+      this.nextTrack = _A_.createElement("div", { className: "ajs-next-track", innerHTML: ">" });
+      this.controls.appendChild(this.nextTrack);
 
     // Create a holder for the progress bars
     this.progressHolder = _A_.createElement("div", { className: "ajs-progress-holder" });

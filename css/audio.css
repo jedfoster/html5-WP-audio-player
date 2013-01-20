@@ -269,3 +269,64 @@ div.description {
 		        border-bottom-left-radius:4px;
 }
 /* --- END Borders --- */
+
+.wp-rtlx .ajs-progress-control {
+/*  position: absolute;*/
+  right: 56px;
+  left: 56px;
+}
+
+
+.wp-rtlx .description {
+/*  display: block;*/
+/*  position: absolute;*/
+/*  z-index: 20;*/
+/*  top: 5px;*/
+/*  right: 84px;*/
+  left: 60px;
+/*  font-size: 11px;*/
+/*  line-height: 1;*/
+/*  overflow: hidden;*/
+/*  text-overflow: ellipsis;*/
+/*  white-space: nowrap;*/
+}
+
+.wp-rtlx .ajs-controls .ajs-time-control {
+/*position: relative;*/
+/*width: auto;*/
+/*height: 15px;*/
+/*top: 4px;*/
+right: 60px;
+/*border-right: none;*/
+/*text-align: right;*/
+/*display: none;*/
+}
+
+.wp-rtlx .ajs-prev-track, .wp-rtlx .ajs-next-track {
+  font-family: "AudioPlayer-UI";
+  text-shadow:none;
+  line-height: 26px;
+  color: #595959;
+  text-align:center;
+  font-size: 12px;
+
+    position: absolute;
+  
+
+  display: block;
+  cursor: pointer;
+}
+
+.wp-rtlx .ajs-prev-track {
+  content: "<";
+  
+  left: 44px;
+  
+}
+
+
+.wp-rtlx .ajs-next-track {
+ content: ">";
+ 
+ right: 44px;
+}
